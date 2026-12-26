@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="반짝이는 산호초 인어 왕국에서 돌고래, 바다거북, 진주 조개와 함께 웃는 유주">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#145f7a"/>
+      <stop offset="55%" stop-color="#104463"/>
+      <stop offset="100%" stop-color="#0b2d47"/>
+    </linearGradient>
+    <radialGradient id="sunRay" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#9cf5ff" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#9cf5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7b8"/>
+      <stop offset="100%" stop-color="#d6b47c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sea)"/>
+  <rect width="800" height="600" fill="url(#sunRay)"/>
+  <!-- Light shafts -->
+  <polygon points="180,0 260,0 360,520 200,520" fill="#a8f5ff" opacity=".09"/>
+  <polygon points="480,0 590,0 520,520 380,520" fill="#a8f5ff" opacity=".1"/>
+  <!-- Rising bubbles -->
+  <g fill="#c9fbff" fill-opacity=".38" stroke="#fff" stroke-width="2">
+    <circle cx="150" cy="180" r="14"/><circle cx="176" cy="138" r="9"/><circle cx="132" cy="116" r="7"/>
+    <circle cx="640" cy="160" r="16"/><circle cx="668" cy="118" r="10"/><circle cx="614" cy="100" r="6"/>
+    <circle cx="300" cy="112" r="8"/><circle cx="512" cy="138" r="11"/>
+  </g>
+  <!-- Sandy floor -->
+  <path d="M0 470 Q200 440 400 476 T800 462 V600 H0 Z" fill="url(#sand)"/>
+  <!-- Colorful corals & seaweed -->
+  <g fill="#ff7fa8">
+    <rect x="64" y="340" width="24" height="145" rx="12"/>
+    <rect x="92" y="380" width="22" height="105" rx="11"/>
+    <rect x="44" y="390" width="22" height="95" rx="11"/>
+  </g>
+  <g fill="#2eb89b">
+    <path d="M168 484 q-24-46 0-92 q24-46 0-92" fill="none" stroke="#3fd1ab" stroke-width="18" stroke-linecap="round"/>
+    <path d="M676 484 q24-46 0-92 q-24-46 0-92" fill="none" stroke="#3fd1ab" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <g fill="#ff9f6e">
+    <rect x="708" y="366" width="26" height="118" rx="13"/>
+    <rect x="738" y="396" width="20" height="88" rx="10"/>
+  </g>
+  <!-- Friendly dolphin swimming upper left -->
+  <g transform="translate(214, 210) rotate(-10)">
+    <path d="M-70 10 q38-46 98-18 q32 14 48 34 q-38 14-88 8 q-32-4-58-24z" fill="#7ec9ff"/>
+    <polygon points="-70,10 -98,-12 -86,18 -100,32 -66,22" fill="#5daee8"/>
+    <circle cx="38" cy="4" r="4" fill="#0b2d47"/>
+    <path d="M-40 16 q30 14 82 6" fill="none" stroke="#e8f8ff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Cute sea turtle upper right -->
+  <g transform="translate(596, 250)">
+    <ellipse cx="0" cy="0" rx="44" ry="26" fill="#4bd4a0"/>
+    <path d="M-24 -6 h48M-16 8 h32M0 -24 v44" stroke="#1e7562" stroke-width="3"/>
+    <circle cx="-54" cy="4" r="14" fill="#6ee8b7"/>
+    <circle cx="-58" cy="2" r="3" fill="#0b2d47"/>
+    <ellipse cx="-18" cy="26" rx="18" ry="8" transform="rotate(24 -18 26)" fill="#6ee8b7"/>
+    <ellipse cx="22" cy="26" rx="16" ry="8" transform="rotate(-18 22 26)" fill="#6ee8b7"/>
+  </g>
+  <!-- Giant glowing pearl shell on right -->
+  <g transform="translate(596, 466)">
+    <path d="M-64 0 a64 46 0 0 1 128 0 z" fill="#ff9cc2"/>
+    <ellipse cx="0" cy="0" rx="64" ry="18" fill="#ffd1e2"/>
+    <circle cx="0" cy="-14" r="22" fill="#fffdf7"/>
+    <circle cx="-6" cy="-20" r="6" fill="#fff" opacity=".9"/>
+  </g>
+  <!-- Explorer girl Yuju with shell crown -->
+  <g transform="translate(0, 12)">
+    <circle cx="338" cy="248" r="28" fill="#2b1e33"/>
+    <circle cx="462" cy="248" r="28" fill="#2b1e33"/>
+    <path d="M342 256 q-12 52 10 80 h96 q22-28 10-80z" fill="#2b1e33"/>
+    <!-- Shimmering sea dress & tail accent -->
+    <path d="M358 332 h84 l26 122 H332 z" fill="#5ce1e6"/>
+    <path d="M372 332 h56 l16 122 H356 z" fill="#ff9cc2"/>
+    <path d="M354 344 q-40 16 -52 50" fill="none" stroke="#ffe1cb" stroke-width="18" stroke-linecap="round"/>
+    <path d="M446 344 q40 16 52 50" fill="none" stroke="#ffe1cb" stroke-width="18" stroke-linecap="round"/>
+    <!-- Head & face -->
+    <rect x="389" y="310" width="22" height="24" rx="10" fill="#ffe1cb"/>
+    <circle cx="400" cy="268" r="53" fill="#ffe1cb"/>
+    <path d="M345 264 q8-50 55-50 q47 0 55 50 q-15-22 -34-16 q-10-14 -21-12 q-11-2 -21 12 q-19-6 -34 16z" fill="#2b1e33"/>
+    <!-- Golden shell tiara -->
+    <polygon points="366,222 378,196 392,216 400,188 408,216 422,196 434,222" fill="#ffd166"/>
+    <circle cx="400" cy="212" r="6" fill="#ff7aa8"/>
+    <circle cx="379" cy="274" r="6.5" fill="#0b2d47"/>
+    <circle cx="421" cy="274" r="6.5" fill="#0b2d47"/>
+    <circle cx="381" cy="271" r="2.3" fill="#fff"/>
+    <circle cx="423" cy="271" r="2.3" fill="#fff"/>
+    <ellipse cx="365" cy="288" rx="9" ry="5.5" fill="#ff9eb5" opacity=".62"/>
+    <ellipse cx="435" cy="288" rx="9" ry="5.5" fill="#ff9eb5" opacity=".62"/>
+    <path d="M386 293 q14 15 28 0 z" fill="#ff6b94"/>
+  </g>
+</svg>
